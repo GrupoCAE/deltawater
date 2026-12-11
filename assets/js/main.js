@@ -208,11 +208,10 @@ document.addEventListener('DOMContentLoaded', function () {
         contactForm.addEventListener('submit', function (e) {
             e.preventDefault();
 
-            formMessage.textContent = currentLang === 'es'
-                ? 'Gracias por tu mensaje. Nuestro formulario de contacto se encuentra actualmente en construcción; con gusto te atendemos directamente en ventas@deltawater.com.mx.'
-                : 'Thank you for your message. Our contact form is currently under construction; we will gladly assist you directly at ventas@deltawater.com.mx.';
+            formMessage.innerHTML = currentLang === 'es'
+                ? 'Gracias por tu mensaje. Nuestro formulario de contacto se encuentra actualmente en construcción; con gusto te atendemos directamente en <a href="mailto:ventas@deltawater.com.mx" class="font-bold underline hover:text-[#1F66C0]">ventas@deltawater.com.mx</a>.'
+                : 'Thank you for your message. Our contact form is currently under construction; we will gladly assist you directly at <a href="mailto:ventas@deltawater.com.mx" class="font-bold underline hover:text-[#1F66C0]">ventas@deltawater.com.mx</a>.';
             formMessage.className = 'mt-4 text-center text-sm font-medium text-[#0C4EAB] bg-[#E5F6FC] p-3 rounded-lg border border-[#8DC9E1]';
-            contactForm.reset();
 
             setTimeout(() => {
                 formMessage.textContent = '';
