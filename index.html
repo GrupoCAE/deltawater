@@ -1,132 +1,729 @@
 <!DOCTYPE html>
-<html>
+<html lang="es" class="scroll-smooth">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<title>Delta Water Quemical de México S.A. de C.V.</title>
-<link rel="stylesheet" type="text/css" href="css/style.css" />
-<link rel="stylesheet" href="css/jquery.fancybox-1.3.1.css" type="text/css" media="screen" />
-<script src="js/jquery-1.4.2.min.js"></script>
-<script src="js/jquery.fancybox-1.3.1.pack.js"></script>
-<script src="js/ajax.js"></script>
-<script src="js/jCarouselLite.js"></script>
-<script src="js/jquery.easing.1.1.js"></script>
-<script src="js/runonload.js"></script>
-<script src="js/jquery.gcae.sendmail.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang-es="Delta Water Quemical de México S.A. de C.V. | Soluciones Integrales en Tratamiento de Agua"
+           data-lang-en="Delta Water Quemical de México S.A. de C.V. | Comprehensive Water Treatment Solutions">
+        Delta Water Quemical de México S.A. de C.V. | Soluciones Integrales en Tratamiento de Agua
+    </title>
+    <meta name="description"
+          content="Empresa 100% mexicana dedicada a la solución integral de problemas relacionados con el agua de procesos industriales: torres de enfriamiento, calderas, chillers, equipos y limpiezas químicas."
+          data-lang-es="Empresa 100% mexicana dedicada a la solución integral de problemas relacionados con el agua de procesos industriales: torres de enfriamiento, calderas, chillers, equipos y limpiezas químicas."
+          data-lang-en="100% Mexican company dedicated to comprehensive solutions for industrial process water: cooling towers, steam boilers, chillers, water treatment equipment, and chemical cleanings.">
+    <link rel="icon" href="assets/images/logo.png" type="image/png">
 
-<script type="text/javascript">
-        $(function() {
-            $("#big_slider").jCarouselLite({
-			    btnNext: "#next",
-        		btnPrev: "#prev",
-				easing: "backin",
-                visible: 1,
-                vertical: true,
-				auto: 4000,
-                speed: 500
-            });
-            
-            $("#small_slider").jCarouselLite({
-				btnNext: "#next",
-        		btnPrev: "#prev",
-				easing: "backin",
-                visible: 1,
-				auto: 4000,
-                speed: 500
-            });
-        });
-</script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            primary: '#0C4EAB',
+                            navy: '#14547F',
+                            hover: '#1F66C0',
+                            sky: '#8DC9E1',
+                            ice: '#E5F6FC',
+                            dark: '#030529'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
 
-<script type="text/javascript">
-$(document).ready(function() {	
-	$("a.image").fancybox();
-});
-</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
 </head>
+<body class="bg-gray-50 text-gray-700 antialiased">
 
-<body>
+    <!-- Header / Navbar -->
+    <header class="bg-white/95 backdrop-blur-sm shadow-sm border-b border-gray-100 fixed top-0 left-0 right-0 z-50">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 h-18 py-2.5 flex justify-between items-center">
+            <a href="#inicio" class="flex items-center nav-link focus:outline-none">
+                <img src="assets/images/logo.png"
+                     alt="Delta Water Quemical de México S.A. de C.V."
+                     class="h-11 sm:h-12 w-auto object-contain transition-transform duration-200 hover:scale-105">
+            </a>
 
-<div id="nav_wrap">
-    <div id="nav">
-	
-        <a id="logo" href="index.html"><img id="logo2" src="./images/logo.png"></img></a>
-		
-        <div id="main_nav">
-			<ul>
-				<li><a href="index.html">Principal</a></li>
-				<li><a href="quienes_somos.html">Quienes Somos</a></li>
-				<li><a href="servicios.html">Servicios</a></li>
-				<li><a href="productos.html">Productos</a></li>
-				<li><a href="contacto.html">Contacto</a></li>
-			</ul>
-        </div> <!--end main_nav-->
-		
-    </div> <!--end nav-->
-</div> <!--end nav_wrap-->
-    
-<div id="header_wrap">
-	<div id="header">
-    
-
-        <div id="prev"></div> 
-        <div id="big_slider">
-            <ul>				
-				<li><img src="images/image_01.jpg" alt="" /></li>
-				<li><img src="images/image_02.jpg" alt="" /></li>
-                <li><img src="images/image_03.jpg" alt="" /></li>
-                <li><img src="images/image_04.jpg" alt="" /></li>
-			</ul>
-        </div> 
-        <div id="next"></div> 
-
-    
-	</div> <!--end header-->
-</div> <!--end header_wrap-->
-
-<div id="main_wrap">
-	<div id="main">
-    
-    	<div id="main_content">
-        
-            <div class="col_2">
-                <h3 class="title">Delta Water Quemical</h3>
-                <p>Empresa 100% mexciana dedicada a la solución integral de problemas relacionados con el agua de procesos industriales.</p>
+            <div class="hidden md:flex items-center space-x-1 lg:space-x-2">
+                <a href="#inicio" class="text-brand-navy hover:text-white hover:bg-brand-hover px-3 py-2 rounded-lg text-sm font-medium transition nav-link" data-lang-es="Principal" data-lang-en="Home">Principal</a>
+                <a href="#nosotros" class="text-brand-navy hover:text-white hover:bg-brand-hover px-3 py-2 rounded-lg text-sm font-medium transition nav-link" data-lang-es="Quiénes Somos" data-lang-en="About Us">Quiénes Somos</a>
+                <a href="#servicios" class="text-brand-navy hover:text-white hover:bg-brand-hover px-3 py-2 rounded-lg text-sm font-medium transition nav-link" data-lang-es="Servicios" data-lang-en="Services">Servicios</a>
+                <a href="#productos" class="text-brand-navy hover:text-white hover:bg-brand-hover px-3 py-2 rounded-lg text-sm font-medium transition nav-link" data-lang-es="Productos" data-lang-en="Products">Productos</a>
+                <a href="#contacto" class="text-brand-navy hover:text-white hover:bg-brand-hover px-3 py-2 rounded-lg text-sm font-medium transition nav-link" data-lang-es="Contacto" data-lang-en="Contact">Contacto</a>
             </div>
-            
-		</div> <!--end main_content-->
-       
-		<div id="sidebar">
-        
-			<div class="col_2_last">
-				<h3 class="title">Nuestro Objetivo</h3>
-                <p>Brindarle asesoramiento necesario y adecuado, ofreciendo proyectos y estudios de ingeniería con soluciones confiables, económicas y eficientes.</p>
-			</div>
-            
-		</div> <!--end sidebar-->
-	</div> <!--end main-->
-</div> <!--end main_wrap-->
 
-<div id="footer_wrap">
-	<div id="footer">
-        
-       <div class="col_2">
-            <ul id="footer_links">
-                <li><a href="index.html">Principal</a></li>
-                <li><a href="quienes_somos.html">Quienes Somos</a></li>
-                <li><a href="servicios.html">Servicios</a></li>
-                <li><a href="productos.html">Productos</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-            </ul>            
-       </div>
-       
-       <div class="col_2_last">
-           <a class="footer_logo" href="index.html"><img src="images/logo_small.png" alt="Delta WaterQuemical de México S.A. de C.V." /></a> 
-           <div class="clear"></div>      
-           <p class="copyright">&copy; 2012 Delta Water Quemical de México S.A. de C.V.</p>
-           <p class="createdby">Design by <a href="http://www.grupocae.net" target="_blank">Grupo CAE</a>&copy;</p>
-       </div>
-       
-    </div> <!--end footer-->
-</div> <!--end footer_wrap-->
+            <div class="flex items-center space-x-2">
+                <div class="flex items-center space-x-1 border border-gray-200 rounded-full p-1 bg-gray-50" role="group" aria-label="Language selector">
+                    <button id="lang-es" type="button" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#0C4EAB] text-white transition lang-btn" data-lang="es" aria-pressed="true">ES</button>
+                    <button id="lang-en" type="button" class="text-xs font-semibold px-2.5 py-1 rounded-full text-gray-600 hover:bg-gray-100 transition lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
 
+                <button id="mobileMenuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu"
+                        data-lang-es-aria="Abrir menú principal" data-lang-en-aria="Open main menu"
+                        aria-label="Abrir menú principal"
+                        class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-brand-navy hover:text-white hover:bg-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary">
+                    <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <svg class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden border-t border-gray-100 bg-white" id="mobileMenu">
+            <div class="px-4 pt-2 pb-4 space-y-1">
+                <a href="#inicio" class="text-brand-navy hover:bg-brand-primary hover:text-white block px-3 py-2.5 rounded-lg text-base font-medium transition nav-link" data-lang-es="Principal" data-lang-en="Home">Principal</a>
+                <a href="#nosotros" class="text-brand-navy hover:bg-brand-primary hover:text-white block px-3 py-2.5 rounded-lg text-base font-medium transition nav-link" data-lang-es="Quiénes Somos" data-lang-en="About Us">Quiénes Somos</a>
+                <a href="#servicios" class="text-brand-navy hover:bg-brand-primary hover:text-white block px-3 py-2.5 rounded-lg text-base font-medium transition nav-link" data-lang-es="Servicios" data-lang-en="Services">Servicios</a>
+                <a href="#productos" class="text-brand-navy hover:bg-brand-primary hover:text-white block px-3 py-2.5 rounded-lg text-base font-medium transition nav-link" data-lang-es="Productos" data-lang-en="Products">Productos</a>
+                <a href="#contacto" class="text-brand-navy hover:bg-brand-primary hover:text-white block px-3 py-2.5 rounded-lg text-base font-medium transition nav-link" data-lang-es="Contacto" data-lang-en="Contact">Contacto</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-[68px]">
+        <!-- Hero Carousel -->
+        <section id="inicio" class="relative">
+            <div class="carousel-container flex items-center justify-center">
+                <div class="carousel-slide active">
+                    <img src="assets/images/image_01.jpg"
+                         data-lang-es-alt="Tratamiento integral de agua para procesos industriales"
+                         data-lang-en-alt="Comprehensive water treatment for industrial processes"
+                         alt="Tratamiento integral de agua para procesos industriales">
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/image_02.jpg"
+                         data-lang-es-alt="Equipos y sistemas avanzados de filtración industrial"
+                         data-lang-en-alt="Advanced industrial water filtration systems and equipment"
+                         alt="Equipos y sistemas avanzados de filtración industrial">
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/image_03.jpg"
+                         data-lang-es-alt="Programas químicos para torres de enfriamiento y calderas"
+                         data-lang-en-alt="Chemical programs for cooling towers and steam boilers"
+                         alt="Programas químicos para torres de enfriamiento y calderas">
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/images/image_04.jpg"
+                         data-lang-es-alt="Asesoría técnica e ingeniería en tratamiento de agua"
+                         data-lang-en-alt="Technical consulting and water treatment engineering"
+                         alt="Asesoría técnica e ingeniería en tratamiento de agua">
+                </div>
+
+                <div class="carousel-overlay"></div>
+
+                <div class="carousel-content">
+                    <h1 class="text-2xl sm:text-4xl md:text-5xl font-bold tracking-tight mb-3 sm:mb-4"
+                        data-lang-es="Soluciones Integrales en Agua de Procesos Industriales"
+                        data-lang-en="Comprehensive Solutions for Industrial Process Water">
+                        Soluciones Integrales en Agua de Procesos Industriales
+                    </h1>
+                    <p class="text-sm sm:text-lg md:text-xl text-gray-100 max-w-2xl mx-auto mb-6"
+                       data-lang-es="Empresa 100% mexicana especializada en programas orgánicos amigables con el medio ambiente para torres de enfriamiento, calderas, chillers y agua de proceso."
+                       data-lang-en="100% Mexican company specializing in eco-friendly, fully organic treatment programs for cooling towers, steam boilers, chillers, and process water.">
+                        Empresa 100% mexicana especializada en programas orgánicos amigables con el medio ambiente para torres de enfriamiento, calderas, chillers y agua de proceso.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+                        <a href="#productos"
+                           class="w-full sm:w-auto bg-white text-brand-primary hover:bg-brand-ice font-semibold py-2.5 px-6 rounded-lg shadow-md transition nav-link"
+                           data-lang-es="Ver Productos" data-lang-en="View Products">
+                            Ver Productos
+                        </a>
+                        <a href="#contacto"
+                           class="w-full sm:w-auto bg-brand-primary border-2 border-brand-primary text-white hover:bg-brand-hover hover:border-brand-hover font-semibold py-2.5 px-6 rounded-lg shadow-md transition nav-link"
+                           data-lang-es="Solicitar Asesoría" data-lang-en="Request Consulting">
+                            Solicitar Asesoría
+                        </a>
+                    </div>
+                </div>
+
+                <button type="button" class="carousel-arrow prev"
+                        data-lang-es-aria="Imagen anterior" data-lang-en-aria="Previous slide"
+                        aria-label="Imagen anterior">
+                    <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
+                    </svg>
+                </button>
+                <button type="button" class="carousel-arrow next"
+                        data-lang-es-aria="Siguiente imagen" data-lang-en-aria="Next slide"
+                        aria-label="Siguiente imagen">
+                    <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                    </svg>
+                </button>
+
+                <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 flex items-center space-x-2">
+                    <button type="button" class="carousel-dot active" aria-label="Slide 1" aria-current="true"></button>
+                    <button type="button" class="carousel-dot" aria-label="Slide 2" aria-current="false"></button>
+                    <button type="button" class="carousel-dot" aria-label="Slide 3" aria-current="false"></button>
+                    <button type="button" class="carousel-dot" aria-label="Slide 4" aria-current="false"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resumen: Delta Water & Objetivo -->
+        <section id="resumen" class="bg-white section-padding border-b border-gray-100">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                    <div class="bg-brand-ice/60 border border-brand-sky/50 rounded-xl p-6 sm:p-8">
+                        <h2 class="text-2xl font-bold text-brand-primary mb-3"
+                            data-lang-es="Delta Water Quemical"
+                            data-lang-en="Delta Water Quemical">
+                            Delta Water Quemical
+                        </h2>
+                        <p class="text-gray-700 leading-relaxed"
+                           data-lang-es="Empresa 100% mexicana dedicada a la solución integral de problemas relacionados con el agua de procesos industriales."
+                           data-lang-en="100% Mexican company dedicated to providing comprehensive solutions for industrial process water challenges.">
+                            Empresa 100% mexicana dedicada a la solución integral de problemas relacionados con el agua de procesos industriales.
+                        </p>
+                    </div>
+                    <div class="bg-brand-ice/60 border border-brand-sky/50 rounded-xl p-6 sm:p-8">
+                        <h2 class="text-2xl font-bold text-brand-primary mb-3"
+                            data-lang-es="Nuestro Objetivo"
+                            data-lang-en="Our Objective">
+                            Nuestro Objetivo
+                        </h2>
+                        <p class="text-gray-700 leading-relaxed"
+                           data-lang-es="Brindarle asesoramiento necesario y adecuado, ofreciendo proyectos y estudios de ingeniería con soluciones confiables, económicas y eficientes."
+                           data-lang-en="To provide you with the necessary and proper consulting, offering engineering projects and studies with reliable, cost-effective, and efficient solutions.">
+                            Brindarle asesoramiento necesario y adecuado, ofreciendo proyectos y estudios de ingeniería con soluciones confiables, económicas y eficientes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiénes Somos & Compromiso -->
+        <section id="nosotros" class="bg-gray-50 section-padding">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-4xl mx-auto text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-brand-primary mb-4"
+                        data-lang-es="¿Quiénes Somos?"
+                        data-lang-en="About Us">
+                        ¿Quiénes Somos?
+                    </h2>
+                    <p class="text-gray-600 leading-relaxed mb-4"
+                       data-lang-es="Delta Water Quemical de México es una empresa 100% mexicana que nace a partir de la necesidad de ayudar a resolver con experiencia y profesionalismo cualquier problema relacionado con el agua. Suministramos y ofrecemos productos y servicios de calidad, realizando previos estudios de campo para la detección de problemas e implementando mejoras continuas que se adecuen a las necesidades y exigencias de cada cliente, innovando constantemente nuestros productos para eficientar el uso y reúso del agua."
+                       data-lang-en="Delta Water Quemical de México is a 100% Mexican company founded to solve any water-related challenge with experience and professionalism. We supply quality products and services, performing field studies to detect issues early and implementing continuous improvements tailored to each client's needs, while innovating to optimize water use and reuse.">
+                        Delta Water Quemical de México es una empresa 100% mexicana que nace a partir de la necesidad de ayudar a resolver con experiencia y profesionalismo cualquier problema relacionado con el agua. Suministramos y ofrecemos productos y servicios de calidad, realizando previos estudios de campo para la detección de problemas e implementando mejoras continuas que se adecuen a las necesidades y exigencias de cada cliente, innovando constantemente nuestros productos para eficientar el uso y reúso del agua.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed"
+                       data-lang-es="Nos especializamos en brindar programas integrales de tratamiento de agua, amigables con el medio ambiente y totalmente orgánicos para Torres de Enfriamiento, Generación de Vapor, Agua de Proceso y Sistemas Cerrados (Chiller), ofreciendo estabilidad, confiabilidad y asesoramiento personalizado a partir de proyectos y estudios de ingeniería."
+                       data-lang-en="We specialize in comprehensive, environmentally friendly, and fully organic water treatment programs for Cooling Towers, Steam Generation, Process Water, and Closed Systems (Chillers), delivering stability, reliability, and personalized engineering consulting.">
+                        Nos especializamos en brindar programas integrales de tratamiento de agua, amigables con el medio ambiente y totalmente orgánicos para Torres de Enfriamiento, Generación de Vapor, Agua de Proceso y Sistemas Cerrados (Chiller), ofreciendo estabilidad, confiabilidad y asesoramiento personalizado a partir de proyectos y estudios de ingeniería.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+                    <!-- Nuestro Compromiso -->
+                    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 sm:p-8">
+                        <h3 class="text-2xl font-bold text-brand-navy mb-4"
+                            data-lang-es="Nuestro Compromiso"
+                            data-lang-en="Our Commitment">
+                            Nuestro Compromiso
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed mb-4"
+                           data-lang-es="Estamos comprometidos en buscar continuamente soluciones innovadoras para contribuir en la protección del medio ambiente."
+                           data-lang-en="We are committed to continuously seeking innovative solutions to contribute to environmental protection.">
+                            Estamos comprometidos en buscar continuamente soluciones innovadoras para contribuir en la protección del medio ambiente.
+                        </p>
+                        <ul class="space-y-2.5 text-gray-600 mb-5">
+                            <li class="flex items-start space-x-2.5">
+                                <svg class="h-5 w-5 text-brand-primary flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span data-lang-es="Ahorros de agua y energía, y mayor eficiencia en los procesos de producción." data-lang-en="Water and energy savings, and higher efficiency in production processes.">Ahorros de agua y energía, y mayor eficiencia en los procesos de producción.</span>
+                            </li>
+                            <li class="flex items-start space-x-2.5">
+                                <svg class="h-5 w-5 text-brand-primary flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span data-lang-es="Minimizar mantenimiento por paros no programados y aumentar la vida útil de los equipos." data-lang-en="Minimize unscheduled downtime maintenance and extend equipment lifespan.">Minimizar mantenimiento por paros no programados y aumentar la vida útil de los equipos.</span>
+                            </li>
+                            <li class="flex items-start space-x-2.5">
+                                <svg class="h-5 w-5 text-brand-primary flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span data-lang-es="Tiempos de respuesta inmediatos, capacitación continua y entrega oportuna y segura de productos químicos." data-lang-en="Immediate response times, continuous training, and timely, safe delivery of chemical products.">Tiempos de respuesta inmediatos, capacitación continua y entrega oportuna y segura de productos químicos.</span>
+                            </li>
+                        </ul>
+                        <blockquote class="border-l-4 border-brand-primary bg-brand-ice/50 p-4 rounded-r-lg text-sm italic text-brand-navy"
+                                    data-lang-es="&quot;La prioridad es nuestro cliente; trabajamos con coordinación y disponibilidad profesional para cumplir sus exigencias.&quot;"
+                                    data-lang-en="&quot;Our client is our priority; we work with professional coordination and availability to meet your demands.&quot;">
+                            "La prioridad es nuestro cliente; trabajamos con coordinación y disponibilidad profesional para cumplir sus exigencias."
+                        </blockquote>
+                    </div>
+
+                    <!-- Sectores / Industrias -->
+                    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 sm:p-8">
+                        <h3 class="text-2xl font-bold text-brand-navy mb-3"
+                            data-lang-es="Sectores que Atendemos"
+                            data-lang-en="Industries We Serve">
+                            Sectores que Atendemos
+                        </h3>
+                        <p class="text-gray-600 mb-5"
+                           data-lang-es="Nuestro profesionalismo, experiencia y confiabilidad nos han llevado a obtener resultados con éxito en las siguientes áreas:"
+                           data-lang-en="Our professionalism, experience, and reliability have led us to successful results across the following industries:">
+                            Nuestro profesionalismo, experiencia y confiabilidad nos han llevado a obtener resultados con éxito en las siguientes áreas:
+                        </p>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-sm font-medium">
+                            <span class="bg-brand-ice text-brand-navy px-3 py-2 rounded-lg text-center" data-lang-es="Alimentos y Bebidas" data-lang-en="Food & Beverages">Alimentos y Bebidas</span>
+                            <span class="bg-brand-ice text-brand-navy px-3 py-2 rounded-lg text-center" data-lang-es="Farmacéutica" data-lang-en="Pharmaceutical">Farmacéutica</span>
+                            <span class="bg-brand-ice text-brand-navy px-3 py-2 rounded-lg text-center" data-lang-es="Cosméticos" data-lang-en="Cosmetics">Cosméticos</span>
+                            <span class="bg-brand-ice text-brand-navy px-3 py-2 rounded-lg text-center" data-lang-es="Energía" data-lang-en="Energy">Energía</span>
+                            <span class="bg-brand-ice text-brand-navy px-3 py-2 rounded-lg text-center" data-lang-es="Pulpa y Papel" data-lang-en="Pulp & Paper">Pulpa y Papel</span>
+                            <span class="bg-brand-ice text-brand-navy px-3 py-2 rounded-lg text-center" data-lang-es="Edificios" data-lang-en="Buildings">Edificios</span>
+                            <span class="bg-brand-ice text-brand-navy px-3 py-2 rounded-lg text-center" data-lang-es="Comercial" data-lang-en="Commercial">Comercial</span>
+                            <span class="bg-brand-ice text-brand-navy px-3 py-2 rounded-lg text-center" data-lang-es="Acero" data-lang-en="Steel">Acero</span>
+                            <span class="bg-brand-ice text-brand-navy px-3 py-2 rounded-lg text-center" data-lang-es="Plásticos" data-lang-en="Plastics">Plásticos</span>
+                            <span class="bg-brand-ice text-brand-navy px-3 py-2 rounded-lg text-center" data-lang-es="Electrónica" data-lang-en="Electronics">Electrónica</span>
+                            <span class="bg-brand-ice text-brand-navy px-3 py-2 rounded-lg text-center" data-lang-es="Hoteles y Hospitales" data-lang-en="Hotels & Hospitals">Hoteles y Hospitales</span>
+                            <span class="bg-brand-ice text-brand-navy px-3 py-2 rounded-lg text-center" data-lang-es="Textil" data-lang-en="Textile">Textil</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicios -->
+        <section id="servicios" class="bg-white section-padding">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-brand-primary mb-4"
+                        data-lang-es="Nuestros Servicios"
+                        data-lang-en="Our Services">
+                        Nuestros Servicios
+                    </h2>
+                    <p class="text-gray-600 text-base sm:text-lg"
+                       data-lang-es="Análisis físico-químicos en campo, medición de velocidades de corrosión, análisis de resinas aniónicas y catiónicas, análisis de depósitos y limpiezas químicas a intercambiadores de calor."
+                       data-lang-en="On-site physicochemical analyses, corrosion rate measurements, anionic and cationic resin testing, deposit analysis, and chemical cleanings for heat exchangers.">
+                        Análisis físico-químicos en campo, medición de velocidades de corrosión, análisis de resinas aniónicas y catiónicas, análisis de depósitos y limpiezas químicas a intercambiadores de calor.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Torres de Enfriamiento -->
+                    <article class="bg-gray-50 rounded-xl overflow-hidden shadow-sm border border-gray-200 flex flex-col hover:shadow-md transition">
+                        <img src="assets/images/servicios1.jpg"
+                             data-lang-es-alt="Programas de Tratamiento Químico para Torres de Enfriamiento"
+                             data-lang-en-alt="Chemical Treatment Programs for Cooling Towers"
+                             alt="Programas de Tratamiento Químico para Torres de Enfriamiento"
+                             class="w-full h-48 object-cover">
+                        <div class="p-6 flex-1">
+                            <h3 class="text-xl font-bold text-brand-primary mb-3"
+                                data-lang-es="Programas de Tratamiento Químico y Microbiológico para Torres de Enfriamiento"
+                                data-lang-en="Chemical & Microbiological Treatment Programs for Cooling Towers">
+                                Programas de Tratamiento Químico y Microbiológico para Torres de Enfriamiento
+                            </h3>
+                            <ul class="list-disc list-inside text-sm text-gray-600 space-y-1.5">
+                                <li data-lang-es="Inhibidores de incrustación" data-lang-en="Scale inhibitors">Inhibidores de incrustación</li>
+                                <li data-lang-es="Inhibidores de corrosión" data-lang-en="Corrosion inhibitors">Inhibidores de corrosión</li>
+                                <li data-lang-es="Biocidas oxidantes" data-lang-en="Oxidizing biocides">Biocidas oxidantes</li>
+                                <li data-lang-es="Biocidas no oxidantes" data-lang-en="Non-oxidizing biocides">Biocidas no oxidantes</li>
+                                <li data-lang-es="Antiespumantes" data-lang-en="Defoamers">Antiespumantes</li>
+                                <li data-lang-es="Dispersantes" data-lang-en="Dispersants">Dispersantes</li>
+                                <li data-lang-es="Reguladores de pH" data-lang-en="pH regulators">Reguladores de pH</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Generadores de Vapor -->
+                    <article class="bg-gray-50 rounded-xl overflow-hidden shadow-sm border border-gray-200 flex flex-col hover:shadow-md transition">
+                        <img src="assets/images/servicios2_2.jpg"
+                             data-lang-es-alt="Programas de Tratamiento Químico para Generadores de Vapor"
+                             data-lang-en-alt="Chemical Treatment Programs for Steam Generators"
+                             alt="Programas de Tratamiento Químico para Generadores de Vapor"
+                             class="w-full h-48 object-cover">
+                        <div class="p-6 flex-1">
+                            <h3 class="text-xl font-bold text-brand-primary mb-3"
+                                data-lang-es="Programas de Tratamiento Químico para Generadores de Vapor"
+                                data-lang-en="Chemical Treatment Programs for Steam Generators">
+                                Programas de Tratamiento Químico para Generadores de Vapor
+                            </h3>
+                            <ul class="list-disc list-inside text-sm text-gray-600 space-y-1.5">
+                                <li data-lang-es="Inhibidores de incrustación" data-lang-en="Scale inhibitors">Inhibidores de incrustación</li>
+                                <li data-lang-es="Inhibidores de corrosión" data-lang-en="Corrosion inhibitors">Inhibidores de corrosión</li>
+                                <li data-lang-es="Dispersantes de fierro" data-lang-en="Iron dispersants">Dispersantes de fierro</li>
+                                <li data-lang-es="Secuestrantes de oxígeno" data-lang-en="Oxygen scavengers">Secuestrantes de oxígeno</li>
+                                <li data-lang-es="Dispersantes de lodos" data-lang-en="Sludge dispersants">Dispersantes de lodos</li>
+                                <li data-lang-es="Aminas neutralizantes" data-lang-en="Neutralizing amines">Aminas neutralizantes</li>
+                                <li data-lang-es="Aminas fílmicas" data-lang-en="Filming amines">Aminas fílmicas</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Circuitos de Agua Helada -->
+                    <article class="bg-gray-50 rounded-xl overflow-hidden shadow-sm border border-gray-200 flex flex-col hover:shadow-md transition">
+                        <img src="assets/images/servicios3_2.jpg"
+                             data-lang-es-alt="Programas de Tratamiento Químico para Circuitos de Agua Helada"
+                             data-lang-en-alt="Chemical Treatment Programs for Chilled Water Circuits"
+                             alt="Programas de Tratamiento Químico para Circuitos de Agua Helada"
+                             class="w-full h-48 object-cover">
+                        <div class="p-6 flex-1">
+                            <h3 class="text-xl font-bold text-brand-primary mb-3"
+                                data-lang-es="Programas de Tratamiento Químico para Circuitos de Agua Helada"
+                                data-lang-en="Chemical Treatment Programs for Chilled Water Circuits">
+                                Programas de Tratamiento Químico para Circuitos de Agua Helada
+                            </h3>
+                            <ul class="list-disc list-inside text-sm text-gray-600 space-y-1.5">
+                                <li data-lang-es="Inhibidores de corrosión" data-lang-en="Corrosion inhibitors">Inhibidores de corrosión</li>
+                                <li data-lang-es="Biocidas no oxidantes" data-lang-en="Non-oxidizing biocides">Biocidas no oxidantes</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Equipos de Tratamiento -->
+                    <article class="bg-gray-50 rounded-xl overflow-hidden shadow-sm border border-gray-200 flex flex-col hover:shadow-md transition md:col-span-2 lg:col-span-2">
+                        <img src="assets/images/servicios4.jpg"
+                             data-lang-es-alt="Equipos para Tratamiento de Agua"
+                             data-lang-en-alt="Water Treatment Equipment"
+                             alt="Equipos para Tratamiento de Agua"
+                             class="w-full h-52 object-cover">
+                        <div class="p-6 flex-1">
+                            <h3 class="text-xl font-bold text-brand-primary mb-3"
+                                data-lang-es="Equipos para Tratamiento de Agua"
+                                data-lang-en="Water Treatment Equipment">
+                                Equipos para Tratamiento de Agua
+                            </h3>
+                            <ul class="list-disc list-inside text-sm text-gray-600 space-y-1.5 sm:columns-2 sm:gap-6">
+                                <li data-lang-es="Sistemas de filtración mediante camas múltiples" data-lang-en="Multi-media filtration systems">Sistemas de filtración mediante camas múltiples</li>
+                                <li data-lang-es="Sistemas de filtración mediante carbón activado" data-lang-en="Activated carbon filtration systems">Sistemas de filtración mediante carbón activado</li>
+                                <li data-lang-es="Desmineralización mediante resinas de intercambio iónico" data-lang-en="Ion exchange resin demineralization systems">Desmineralización mediante resinas de intercambio iónico</li>
+                                <li data-lang-es="Desmineralización mediante ósmosis inversa" data-lang-en="Reverse osmosis demineralization systems">Desmineralización mediante ósmosis inversa</li>
+                                <li data-lang-es="Dosificadores de químicos" data-lang-en="Chemical dosing systems">Dosificadores de químicos</li>
+                                <li data-lang-es="Instrumentos en línea: pHmetros, conductímetros, medidores de dureza, cloro residual, presión y rotámetros" data-lang-en="Online instrumentation: pH meters, conductivity meters, hardness & residual chlorine analyzers, pressure gauges, and rotameters">Instrumentos en línea: pHmetros, conductímetros, medidores de dureza, cloro residual, presión y rotámetros</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Limpiezas Químicas -->
+                    <article class="bg-gray-50 rounded-xl overflow-hidden shadow-sm border border-gray-200 flex flex-col hover:shadow-md transition">
+                        <img src="assets/images/servicios5.jpg"
+                             data-lang-es-alt="Servicio de Limpiezas Químicas"
+                             data-lang-en-alt="Chemical Cleaning Services"
+                             alt="Servicio de Limpiezas Químicas"
+                             class="w-full h-52 object-cover">
+                        <div class="p-6 flex-1">
+                            <h3 class="text-xl font-bold text-brand-primary mb-3"
+                                data-lang-es="Limpiezas Químicas"
+                                data-lang-en="Chemical Cleanings">
+                                Limpiezas Químicas
+                            </h3>
+                            <p class="text-sm text-gray-600 leading-relaxed"
+                               data-lang-es="Servicio especializado de limpiezas químicas en calderas e intercambiadores de calor para recuperar la eficiencia térmica y proteger sus equipos."
+                               data-lang-en="Specialized chemical cleaning services for boilers and heat exchangers to restore thermal efficiency and protect your equipment.">
+                                Servicio especializado de limpiezas químicas en calderas e intercambiadores de calor para recuperar la eficiencia térmica y proteger sus equipos.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Respaldo Crossflow México -->
+                <div class="mt-12 bg-brand-ice border border-brand-sky rounded-xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="text-center md:text-left max-w-2xl">
+                        <p class="text-base sm:text-lg font-medium text-brand-navy"
+                           data-lang-es="Contamos con el respaldo de Crossflow México, S.A. de C.V., dedicada a la venta de refacciones, fabricación, mantenimiento y reparación de torres de enfriamiento de cualquier tipo y marca."
+                           data-lang-en="Backed by Crossflow México, S.A. de C.V., dedicated to spare parts sales, manufacturing, maintenance, and repair of cooling towers of any type and brand.">
+                            Contamos con el respaldo de Crossflow México, S.A. de C.V., dedicada a la venta de refacciones, fabricación, mantenimiento y reparación de torres de enfriamiento de cualquier tipo y marca.
+                        </p>
+                    </div>
+                    <img src="assets/images/logocf.png"
+                         alt="Crossflow México, S.A. de C.V."
+                         class="h-14 sm:h-16 w-auto object-contain flex-shrink-0">
+                </div>
+            </div>
+        </section>
+
+        <!-- Productos -->
+        <section id="productos" class="bg-gray-100 section-padding">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-brand-primary mb-4"
+                        data-lang-es="Productos y Equipos"
+                        data-lang-en="Products &amp; Equipment">
+                        Productos y Equipos
+                    </h2>
+                    <p class="text-gray-600 text-base sm:text-lg"
+                       data-lang-es="Productos químicos idóneos para satisfacer las necesidades y requerimientos específicos de cada cliente."
+                       data-lang-en="Specialized chemical products tailored to meet the specific needs and requirements of every client.">
+                        Productos químicos idóneos para satisfacer las necesidades y requerimientos específicos de cada cliente.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+                    <!-- Productos Químicos -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-200 flex flex-col">
+                        <img src="assets/images/productos1.jpg"
+                             data-lang-es-alt="Productos químicos para tratamiento de agua"
+                             data-lang-en-alt="Water treatment chemical products"
+                             alt="Productos químicos para tratamiento de agua"
+                             class="w-full h-56 object-cover">
+                        <div class="p-6 sm:p-8 flex-1">
+                            <h3 class="text-2xl font-bold text-brand-primary mb-4"
+                                data-lang-es="Productos Químicos"
+                                data-lang-en="Chemical Products">
+                                Productos Químicos
+                            </h3>
+                            <ul class="list-disc list-inside text-gray-600 space-y-2 text-sm sm:text-base">
+                                <li data-lang-es="Inhibidores de incrustación y corrosión para torres de enfriamiento, chillers y calderas" data-lang-en="Scale and corrosion inhibitors for cooling towers, chillers, and boilers">Inhibidores de incrustación y corrosión para torres de enfriamiento, chillers y calderas</li>
+                                <li data-lang-es="Dispersantes de fierro" data-lang-en="Iron dispersants">Dispersantes de fierro</li>
+                                <li data-lang-es="Secuestrantes de dureza" data-lang-en="Hardness scavengers">Secuestrantes de dureza</li>
+                                <li data-lang-es="Biocidas oxidantes y no oxidantes" data-lang-en="Oxidizing and non-oxidizing biocides">Biocidas oxidantes y no oxidantes</li>
+                                <li data-lang-es="Antiespumantes" data-lang-en="Defoamers">Antiespumantes</li>
+                                <li data-lang-es="Dispersantes de incrustación, entre otros" data-lang-en="Scale dispersants, among others">Dispersantes de incrustación, entre otros</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Soluciones Integrales y Capacitación -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-200 flex flex-col">
+                        <img src="assets/images/productos2.jpg"
+                             data-lang-es-alt="Programas, equipos y capacitación"
+                             data-lang-en-alt="Programs, equipment, and training"
+                             alt="Programas, equipos y capacitación"
+                             class="w-full h-56 object-cover">
+                        <div class="p-6 sm:p-8 flex-1">
+                            <h3 class="text-2xl font-bold text-brand-primary mb-4"
+                                data-lang-es="Soluciones Integrales y Capacitación"
+                                data-lang-en="Comprehensive Solutions &amp; Training">
+                                Soluciones Integrales y Capacitación
+                            </h3>
+                            <ul class="list-disc list-inside text-gray-600 space-y-2 text-sm sm:text-base">
+                                <li data-lang-es="Programas de tratamiento químico para sistemas de enfriamiento, generación de vapor y circuitos cerrados de agua helada y caliente" data-lang-en="Chemical treatment programs for cooling systems, steam generation, and closed chilled/hot water circuits">Programas de tratamiento químico para sistemas de enfriamiento, generación de vapor y circuitos cerrados de agua helada y caliente</li>
+                                <li data-lang-es="Diseño, venta, fabricación, instalación y puesta en servicio de sistemas de tratamiento de agua y plantas de aguas residuales" data-lang-en="Design, sales, manufacturing, installation, and commissioning of water treatment systems and wastewater plants">Diseño, venta, fabricación, instalación y puesta en servicio de sistemas de tratamiento de agua y plantas de aguas residuales</li>
+                                <li data-lang-es="Servicio, mantenimiento, optimización, pólizas de servicio y apoyo técnico para torres de enfriamiento (filial Crossflow México)" data-lang-en="Service, maintenance, optimization, service contracts, and technical support for cooling towers (Crossflow México subsidiary)">Servicio, mantenimiento, optimización, pólizas de servicio y apoyo técnico para torres de enfriamiento (filial Crossflow México)</li>
+                                <li data-lang-es="Servicio de limpiezas químicas en calderas e intercambiadores de calor" data-lang-en="Chemical cleaning service for boilers and heat exchangers">Servicio de limpiezas químicas en calderas e intercambiadores de calor</li>
+                                <li data-lang-es="Cursos de capacitación teórico-prácticos para operadores y supervisores de calderas, chillers y torres de enfriamiento" data-lang-en="Theoretical-practical training courses for operators and supervisors of boilers, chillers, and cooling towers">Cursos de capacitación teórico-prácticos para operadores y supervisores de calderas, chillers y torres de enfriamiento</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Presentaciones -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 sm:p-8">
+                    <h3 class="text-2xl font-bold text-brand-primary text-center mb-2"
+                        data-lang-es="Presentaciones a la Medida"
+                        data-lang-en="Tailored Packaging">
+                        Presentaciones a la Medida
+                    </h3>
+                    <p class="text-center text-gray-600 italic mb-8"
+                       data-lang-es="&quot;Presentaciones que se adecuan a la necesidad de cada cliente&quot;"
+                       data-lang-en="&quot;Packaging presentations tailored to each client's needs&quot;">
+                        "Presentaciones que se adecuan a la necesidad de cada cliente"
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                        <img src="assets/images/Prod3_1.jpg"
+                             data-lang-es-alt="Presentación de producto químico 1"
+                             data-lang-en-alt="Chemical product packaging 1"
+                             alt="Presentación de producto químico 1"
+                             class="w-full h-56 object-cover rounded-lg border border-gray-200">
+                        <img src="assets/images/Prod3_2.jpg"
+                             data-lang-es-alt="Presentación de producto químico 2"
+                             data-lang-en-alt="Chemical product packaging 2"
+                             alt="Presentación de producto químico 2"
+                             class="w-full h-56 object-cover rounded-lg border border-gray-200">
+                        <img src="assets/images/Prod3_3.jpg"
+                             data-lang-es-alt="Presentación de producto químico 3"
+                             data-lang-en-alt="Chemical product packaging 3"
+                             alt="Presentación de producto químico 3"
+                             class="w-full h-56 object-cover rounded-lg border border-gray-200">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="bg-white section-padding">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-brand-primary mb-4"
+                        data-lang-es="Contacto"
+                        data-lang-en="Contact Us">
+                        Contacto
+                    </h2>
+                    <p class="text-gray-600 text-base sm:text-lg"
+                       data-lang-es="La prioridad es nuestro cliente y estamos para solucionar sus dudas y problemas en tiempo y forma."
+                       data-lang-en="Our client is our priority and we are here to solve your questions and challenges promptly.">
+                        La prioridad es nuestro cliente y estamos para solucionar sus dudas y problemas en tiempo y forma.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                    <!-- Detalles de Contacto + Mapa -->
+                    <div class="space-y-6">
+                        <div class="bg-brand-ice/60 border border-brand-sky/50 rounded-xl p-6 sm:p-8 space-y-4">
+                            <h3 class="text-xl font-bold text-brand-primary"
+                                data-lang-es="Detalles de Contacto"
+                                data-lang-en="Contact Details">
+                                Detalles de Contacto
+                            </h3>
+
+                            <div class="flex items-start space-x-3 text-gray-700 text-sm sm:text-base">
+                                <svg class="h-5 w-5 text-brand-primary flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                <div>
+                                    <p class="font-semibold text-gray-900" data-lang-es="Oficina Ciudad de México" data-lang-en="Mexico City Office">Oficina Ciudad de México</p>
+                                    <p>Totli No. 40 Int. Edif. 4i - 304, Col. José María Morelos y Pavón, Iztapalapa, Ciudad de México, C.P. 09230</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-3 text-gray-700 text-sm sm:text-base">
+                                <svg class="h-5 w-5 text-brand-primary flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                                <div class="space-y-1">
+                                    <p>
+                                        <span class="font-semibold" data-lang-es="Teléfono CDMX:" data-lang-en="Mexico City Phone:">Teléfono CDMX:</span>
+                                        <a href="tel:+525553044493" class="text-brand-primary hover:underline ml-1">+52 (55) 5304-4493</a>
+                                    </p>
+                                    <p>
+                                        <span class="font-semibold" data-lang-es="Teléfonos / WhatsApp:" data-lang-en="Phones / WhatsApp:">Teléfonos / WhatsApp:</span>
+                                        <a href="https://wa.me/525546038531" target="_blank" rel="noopener noreferrer" class="text-brand-primary hover:underline ml-1">55 4603-8531</a> |
+                                        <a href="https://wa.me/525546037868" target="_blank" rel="noopener noreferrer" class="text-brand-primary hover:underline">55 4603-7868</a> |
+                                        <a href="https://wa.me/525546033560" target="_blank" rel="noopener noreferrer" class="text-brand-primary hover:underline">55 4603-3560</a>
+                                    </p>
+                                    <p>
+                                        <span class="font-semibold" data-lang-es="Oficina Acapulco:" data-lang-en="Acapulco Office:">Oficina Acapulco:</span>
+                                        <a href="tel:+527441002171" class="text-brand-primary hover:underline ml-1">+52 (744) 100-2171</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center space-x-3 text-gray-700 text-sm sm:text-base">
+                                <svg class="h-5 w-5 text-brand-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                                <p>
+                                    <span class="font-semibold" data-lang-es="Correo:" data-lang-en="Email:">Correo:</span>
+                                    <a href="mailto:ventas@deltawater.com.mx" class="text-brand-primary hover:underline ml-1">ventas@deltawater.com.mx</a>
+                                </p>
+                            </div>
+
+                            <div class="flex items-start space-x-3 text-gray-700 text-sm sm:text-base">
+                                <svg class="h-5 w-5 text-brand-primary flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                <p>
+                                    <span class="font-semibold" data-lang-es="Horario:" data-lang-en="Hours:">Horario:</span>
+                                    <span class="ml-1" data-lang-es="Lunes a Viernes: 9:00 AM - 6:00 PM | Sábado: 9:00 AM - 1:00 PM" data-lang-en="Monday to Friday: 9:00 AM - 6:00 PM | Saturday: 9:00 AM - 1:00 PM">Lunes a Viernes: 9:00 AM - 6:00 PM | Sábado: 9:00 AM - 1:00 PM</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="rounded-xl overflow-hidden shadow-sm border border-gray-200">
+                            <iframe
+                                src="https://maps.google.com/maps?q=Totli%2040%2C%20Jose%20Maria%20Morelos%20y%20Pavon%2C%20Iztapalapa%2C%2009230%20Ciudad%20de%20Mexico&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                width="100%"
+                                height="280"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                data-lang-es-title="Mapa de ubicación de Delta Water en Iztapalapa, CDMX"
+                                data-lang-en-title="Delta Water location map in Iztapalapa, Mexico City"
+                                title="Mapa de ubicación de Delta Water en Iztapalapa, CDMX">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <!-- Formulario -->
+                    <div class="bg-gray-50 p-6 sm:p-8 rounded-xl shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-bold text-gray-900 mb-6"
+                            data-lang-es="Envíanos un Mensaje"
+                            data-lang-en="Send Us a Message">
+                            Envíanos un Mensaje
+                        </h3>
+                        <form id="contactForm" action="#" method="POST" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700" data-lang-es="Nombre" data-lang-en="Name">Nombre</label>
+                                <input type="text" name="name" id="name" autocomplete="name" required
+                                       data-lang-es-placeholder="Tu nombre completo" data-lang-en-placeholder="Your full name"
+                                       placeholder="Tu nombre completo"
+                                       class="mt-1 block w-full px-3.5 py-2.5 bg-white border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary text-sm">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700" data-lang-es="Correo Electrónico" data-lang-en="Email Address">Correo Electrónico</label>
+                                <input type="email" name="email" id="email" autocomplete="email" required
+                                       data-lang-es-placeholder="correo@empresa.com" data-lang-en-placeholder="email@company.com"
+                                       placeholder="correo@empresa.com"
+                                       class="mt-1 block w-full px-3.5 py-2.5 bg-white border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary text-sm">
+                            </div>
+                            <div>
+                                <label for="subject" class="block text-sm font-medium text-gray-700" data-lang-es="Asunto" data-lang-en="Subject">Asunto</label>
+                                <input type="text" name="subject" id="subject" required
+                                       data-lang-es-placeholder="Cotización, asesoría técnica, análisis..." data-lang-en-placeholder="Quote, technical consulting, water analysis..."
+                                       placeholder="Cotización, asesoría técnica, análisis..."
+                                       class="mt-1 block w-full px-3.5 py-2.5 bg-white border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary text-sm">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700" data-lang-es="Mensaje" data-lang-en="Message">Mensaje</label>
+                                <textarea id="message" name="message" rows="5" required
+                                          data-lang-es-placeholder="Cuéntanos sobre tu sistema o requerimiento..." data-lang-en-placeholder="Tell us about your system or requirement..."
+                                          placeholder="Cuéntanos sobre tu sistema o requerimiento..."
+                                          class="mt-1 block w-full px-3.5 py-2.5 bg-white border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary text-sm"></textarea>
+                            </div>
+                            <button type="submit"
+                                    class="w-full py-3 px-4 rounded-lg shadow-sm text-sm font-semibold text-white bg-brand-primary hover:bg-brand-hover focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-primary transition"
+                                    data-lang-es="Enviar Mensaje"
+                                    data-lang-en="Send Message">
+                                Enviar Mensaje
+                            </button>
+                        </form>
+                        <p id="form-message" class="mt-4 text-center text-sm" role="status" aria-live="polite"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#0B2D5B] text-blue-100 py-10">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <a href="#inicio" class="inline-block mb-4 nav-link">
+                        <img src="assets/images/logo_small.png" alt="Delta Water Quemical de México S.A. de C.V." class="h-12 w-auto object-contain">
+                    </a>
+                    <p class="text-sm text-blue-100/80 leading-relaxed"
+                       data-lang-es="Soluciones integrales en tratamiento de agua para procesos industriales."
+                       data-lang-en="Comprehensive water treatment solutions for industrial processes.">
+                        Soluciones integrales en tratamiento de agua para procesos industriales.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-base font-semibold text-white mb-4" data-lang-es="Navegación" data-lang-en="Navigation">Navegación</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#inicio" class="hover:text-white transition nav-link" data-lang-es="Principal" data-lang-en="Home">Principal</a></li>
+                        <li><a href="#nosotros" class="hover:text-white transition nav-link" data-lang-es="Quiénes Somos" data-lang-en="About Us">Quiénes Somos</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition nav-link" data-lang-es="Servicios" data-lang-en="Services">Servicios</a></li>
+                        <li><a href="#productos" class="hover:text-white transition nav-link" data-lang-es="Productos" data-lang-en="Products">Productos</a></li>
+                        <li><a href="#contacto" class="hover:text-white transition nav-link" data-lang-es="Contacto" data-lang-en="Contact">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-base font-semibold text-white mb-4" data-lang-es="Contacto Directo" data-lang-en="Direct Contact">Contacto Directo</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="tel:+525553044493" class="hover:text-white transition">+52 (55) 5304-4493</a></li>
+                        <li><a href="mailto:ventas@deltawater.com.mx" class="hover:text-white transition">ventas@deltawater.com.mx</a></li>
+                        <li class="text-blue-100/80">Iztapalapa, Ciudad de México, C.P. 09230</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-blue-900 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs sm:text-sm text-blue-200/80 gap-2">
+                <p>&copy; <span id="currentYear"></span> Delta Water Quemical de México S.A. de C.V. <span data-lang-es="Todos los derechos reservados." data-lang-en="All rights reserved.">Todos los derechos reservados.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTopBtn" type="button"
+            data-lang-es-title="Volver arriba" data-lang-en-title="Back to top"
+            data-lang-es-aria="Volver arriba" data-lang-en-aria="Back to top"
+            title="Volver arriba" aria-label="Volver arriba"
+            class="fixed bottom-5 right-5 bg-brand-primary hover:bg-brand-hover text-white p-3 rounded-full shadow-lg opacity-0 invisible z-40">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
