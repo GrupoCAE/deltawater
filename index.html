@@ -628,34 +628,34 @@
                             data-lang-en="Send Us a Message">
                             Envíanos un Mensaje
                         </h3>
-                        <form id="contactForm" action="#" method="POST" class="space-y-4">
+                        <form id="contactForm" action="#" method="POST" novalidate class="space-y-4">
                             <div>
-                                <label for="name" class="block text-sm font-medium text-gray-700" data-lang-es="Nombre" data-lang-en="Name">Nombre</label>
-                                <input type="text" name="name" id="name" autocomplete="name" required
+                                <label for="name" class="block text-sm font-medium text-gray-500" data-lang-es="Nombre" data-lang-en="Name">Nombre</label>
+                                <input type="text" name="name" id="name" autocomplete="name" disabled
                                        data-lang-es-placeholder="Tu nombre completo" data-lang-en-placeholder="Your full name"
                                        placeholder="Tu nombre completo"
-                                       class="mt-1 block w-full px-3.5 py-2.5 bg-white border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary text-sm">
+                                       class="mt-1 block w-full px-3.5 py-2.5 bg-gray-100 text-gray-400 border border-gray-200 rounded-lg shadow-sm cursor-not-allowed text-sm">
                             </div>
                             <div>
-                                <label for="email" class="block text-sm font-medium text-gray-700" data-lang-es="Correo Electrónico" data-lang-en="Email Address">Correo Electrónico</label>
-                                <input type="email" name="email" id="email" autocomplete="email" required
+                                <label for="email" class="block text-sm font-medium text-gray-500" data-lang-es="Correo Electrónico" data-lang-en="Email Address">Correo Electrónico</label>
+                                <input type="email" name="email" id="email" autocomplete="email" disabled
                                        data-lang-es-placeholder="correo@empresa.com" data-lang-en-placeholder="email@company.com"
                                        placeholder="correo@empresa.com"
-                                       class="mt-1 block w-full px-3.5 py-2.5 bg-white border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary text-sm">
+                                       class="mt-1 block w-full px-3.5 py-2.5 bg-gray-100 text-gray-400 border border-gray-200 rounded-lg shadow-sm cursor-not-allowed text-sm">
                             </div>
                             <div>
-                                <label for="subject" class="block text-sm font-medium text-gray-700" data-lang-es="Asunto" data-lang-en="Subject">Asunto</label>
-                                <input type="text" name="subject" id="subject" required
+                                <label for="subject" class="block text-sm font-medium text-gray-500" data-lang-es="Asunto" data-lang-en="Subject">Asunto</label>
+                                <input type="text" name="subject" id="subject" disabled
                                        data-lang-es-placeholder="Cotización, asesoría técnica, análisis..." data-lang-en-placeholder="Quote, technical consulting, water analysis..."
                                        placeholder="Cotización, asesoría técnica, análisis..."
-                                       class="mt-1 block w-full px-3.5 py-2.5 bg-white border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary text-sm">
+                                       class="mt-1 block w-full px-3.5 py-2.5 bg-gray-100 text-gray-400 border border-gray-200 rounded-lg shadow-sm cursor-not-allowed text-sm">
                             </div>
                             <div>
-                                <label for="message" class="block text-sm font-medium text-gray-700" data-lang-es="Mensaje" data-lang-en="Message">Mensaje</label>
-                                <textarea id="message" name="message" rows="5" required
+                                <label for="message" class="block text-sm font-medium text-gray-500" data-lang-es="Mensaje" data-lang-en="Message">Mensaje</label>
+                                <textarea id="message" name="message" rows="5" disabled
                                           data-lang-es-placeholder="Cuéntanos sobre tu sistema o requerimiento..." data-lang-en-placeholder="Tell us about your system or requirement..."
                                           placeholder="Cuéntanos sobre tu sistema o requerimiento..."
-                                          class="mt-1 block w-full px-3.5 py-2.5 bg-white border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary text-sm"></textarea>
+                                          class="mt-1 block w-full px-3.5 py-2.5 bg-gray-100 text-gray-400 border border-gray-200 rounded-lg shadow-sm cursor-not-allowed text-sm"></textarea>
                             </div>
                             <button type="submit" id="submitBtn"
                                     class="w-full py-3 px-4 rounded-lg shadow-sm text-sm font-semibold text-white bg-brand-primary hover:bg-brand-hover focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-primary transition"
