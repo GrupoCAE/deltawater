@@ -203,21 +203,21 @@ document.addEventListener('DOMContentLoaded', function () {
         currentYearSpan.textContent = new Date().getFullYear();
     }
 
-    // --- Contact Form (Client-side validation & feedback) ---
+    // --- Contact Form (Under construction notice) ---
     if (contactForm && formMessage) {
         contactForm.addEventListener('submit', function (e) {
             e.preventDefault();
 
             formMessage.textContent = currentLang === 'es'
-                ? 'Gracias por tu mensaje. Por el momento este formulario es demostrativo; escríbenos directo a ventas@deltawater.com.mx.'
-                : 'Thank you for your message. This form is currently in demo mode; please email us directly at ventas@deltawater.com.mx.';
-            formMessage.className = 'mt-4 text-center text-sm font-medium text-[#0C4EAB] bg-[#E5F6FC] p-3 rounded-md';
+                ? 'Gracias por tu mensaje. Nuestro formulario de contacto se encuentra actualmente en construcción; con gusto te atendemos directamente en ventas@deltawater.com.mx.'
+                : 'Thank you for your message. Our contact form is currently under construction; we will gladly assist you directly at ventas@deltawater.com.mx.';
+            formMessage.className = 'mt-4 text-center text-sm font-medium text-[#0C4EAB] bg-[#E5F6FC] p-3 rounded-lg border border-[#8DC9E1]';
             contactForm.reset();
 
             setTimeout(() => {
                 formMessage.textContent = '';
                 formMessage.className = 'mt-4 text-center text-sm';
-            }, 8000);
+            }, 9000);
         });
     }
 });
